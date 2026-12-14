@@ -1,0 +1,6 @@
+{
+  "name": "AquaSync",
+  "description": "Smart water tank level monitoring and remote motor pump control.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
